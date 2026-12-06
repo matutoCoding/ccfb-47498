@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>鳞片结构色展示系统 · Morpho Lab</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div>
+            <h1>鳞片结构色</h1>
+            <p>Morpho Lab · 多层膜干涉</p>
+          </div>
+        </div>
+        <nav id="nav" class="nav"></nav>
+        <div class="sidebar-foot">
+          <div id="fps-badge" class="fps-badge" title="实时渲染帧率">— FPS</div>
+          <p class="db-hint">数据保存在本机 IndexedDB</p>
+        </div>
+      </aside>
+      <main id="view" class="view"></main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
